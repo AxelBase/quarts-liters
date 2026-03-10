@@ -79,5 +79,20 @@
 </div>
 
 <style>
-  /* Paste your full prose + layout style block here – identical to the Privacy Policy file */
+  /* Paste your full prose + layout style block here – identical to the example you provided */
+  .post-layout { max-width: 800px; padding-top: 2rem; padding-bottom: 4rem; }
+  .breadcrumbs { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--text-secondary); }
+  .breadcrumbs a { color: var(--accent-secondary); }
+  .breadcrumbs a:hover { text-decoration: underline; }
+  .breadcrumbs p { margin: 0; }
+  .prose { line-height: 1.8; }
+  .prose .post-meta { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; }
+  .prose h1, .prose h2 { color: var(--accent-secondary); }
+  .prose h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  .prose h2 { margin-top: 2.5rem; border-bottom: 1px solid var(--secondary-bg); padding-bottom: 0.5rem; }
+  .prose p { color: var(--text-primary); }
+  .prose ul { list-style-type: '→ '; padding-left: 1.5rem; color: var(--text-primary); }
+  .prose ul li::marker { color: var(--accent-primary); }
+  .prose ul li { padding-left: 0.5rem; margin-bottom: 0.5rem; }
+  .prose .italic-note { font-style: italic; color: var(--text-secondary); text-align: center; margin-top: 3rem; }
 </style>
