@@ -96,7 +96,7 @@
     padding-bottom: 1rem;
   }
 
-  .prose h1, .prose h2, .prose h3 {
+  .prose h1, .prose h2 {
     color: var(--accent-secondary);
   }
 
