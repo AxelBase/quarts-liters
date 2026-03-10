@@ -1,0 +1,51 @@
+/* src/app.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --oyster-white: #EAE6CA;
+  --oyster-dark: #D1CDAF;
+  --brand-charcoal: #333333;
+  --accent-gold: #B5A46D; /* Sophisticated accent for Oyster White */
+  --white: #ffffff;
+  --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--oyster-white);
+  font-family: 'Poppins', sans-serif;
+  color: var(--brand-charcoal);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Custom Bubbly Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--oyster-white);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--oyster-dark);
+  border-radius: 10px;
+}
+
+/* Utility for bubbly cards */
+.bubble-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+  transition: var(--transition-smooth);
+}
+
+.bubble-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
